@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /setup.ps1
+
+Sitemap: https://mellstroygames.lol/sitemap.xml
